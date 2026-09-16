@@ -1,0 +1,30 @@
+.env
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environments
+venv/
+dbt_venv/
+airflow_venv/
+
+# dbt
+target/
+logs/
+dbt.log
+dbt_packages/
+
+# Airflow
+airflow/logs/
+airflow_project/logs/
+*.pid
+*standalone_admin_password.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
