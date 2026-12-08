@@ -273,8 +273,5 @@ CI validation with GitHub Actions
 Author
 
 **Sabari Samudrala**
-- **Email:** samudrala.sabari21@gmail.com
-- **Phone:** +1 989 933 8609
-- **LinkedIn:** https://www.linkedin.com/in/sabari-s-154612334
-- **Location:** Bensalem, Pennsylvania, United States
+
 
